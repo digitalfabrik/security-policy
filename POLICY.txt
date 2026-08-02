@@ -68,6 +68,11 @@ to the original vulnerability report and/or CVE number.
 We will not answer general inquiries about the existence of bug bounty
 programs.
 
+Security researchers which seem to rely an LLMs to generate reports will
+be blocked if the false positive rate is higher than 60% after 5 reports.
+Researches that send LLM generated reports that are obviously false
+positives will be blocked immediately.
+
 5. Bug Bounties / Vulnerability Rewards
 
 The amount of the reward payed depends on the severity of the found
