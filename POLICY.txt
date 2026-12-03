@@ -12,7 +12,8 @@ Services can be identified by the following means:
 
 We generally invite security researchers to search for vulnerabilities
 in our services. We kindly ask to not put any actual user data or
-production systems at risk.
+production systems at risk. We also ask to keep the collected data as
+minimal ask possible.
 
 3. Classification of Vulnerabilities
 
