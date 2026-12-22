@@ -41,6 +41,8 @@ it reports one of the following problems:
        public channels (i.e. APIs).
    10. The vulnerability exists in a third party software and is not deemed
        worthy of fixing by the upstream project.
+   11. A not yet installed release from the last 7 days with vulnerabilities
+       below a CVSS score of 7.5.
 
 4. Reporting Vulnerabilities
 
